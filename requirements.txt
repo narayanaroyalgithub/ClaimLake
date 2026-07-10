@@ -1,0 +1,5 @@
+snowflake-snowpark-python==1.26.0
+python-dotenv==1.0.1
+pandas==2.2.3
+pytest==8.3.4
+
